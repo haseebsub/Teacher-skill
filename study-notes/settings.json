@@ -1,0 +1,45 @@
+{
+  "notes-generator": {
+    "bloom_levels": [
+      {
+        "level": "remember",
+        "description": "Recalling basic facts or information. Example: Remembering the core principles of active listening in a coaching session."
+      },
+      {
+        "level": "understand",
+        "description": "Explaining ideas or concepts. Example: Understanding how a growth mindset helps overcome challenges, like explaining it to a client."
+      },
+      {
+        "level": "apply",
+        "description": "Using information in new situations. Example: Applying the 'SMART goals' framework to help a client set achievable objectives."
+      },
+      {
+        "level": "analyze",
+        "description": "Breaking down information into parts to explore relationships. Example: Analyzing a client's current habits to identify patterns that hinder progress."
+      },
+      {
+        "level": "evaluate",
+        "description": "Justifying a stand or decision. Example: Evaluating the effectiveness of different communication strategies during a team-building workshop."
+      },
+      {
+        "level": "create",
+        "description": "Producing new or original work. Example: Creating a personalized motivation plan for a client based on their unique aspirations and challenges."
+      }
+    ],
+    "output_formats": [
+      "markdown",
+      "flashcards",
+      "quiz"
+    ],
+    "supported_files": [
+      ".txt",
+      ".pdf",
+      ".md"
+    ],
+    "processing": {
+      "chunk_size": 1000,
+      "summarization_ratio": 0.3,
+      "max_output_length": 5000
+    }
+  }
+}
